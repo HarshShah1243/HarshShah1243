@@ -1,16 +1,65 @@
-## Hi there 👋
+# Hi 👋 I'm Harsh Kumar Shah
 
-<!--
-**HarshShah1243/HarshShah1243** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Full Stack Developer | MERN Stack | AI & Data Science  
+🎓 MCA in Artificial Intelligence  
+💻 Building scalable web applications and AI-powered tools
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🔭 Currently working as **Digital & IT Intern at Shree Cement Ltd**
+- 🌱 Learning **AI, Machine Learning and Generative AI**
+- 💡 Interested in **Full Stack Development, AI, and Data Science**
+- ⚡ Passionate about solving real-world problems using technology
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+Python | JavaScript | Java | PHP | SQL
+
+**Frontend**
+React.js | HTML5 | CSS3 | Responsive Design
+
+**Backend**
+Node.js | Express.js | REST API
+
+**Database**
+MySQL | Database Design
+
+**AI / Data**
+Machine Learning | Artificial Intelligence | Generative AI
+
+**Tools**
+Git | GitHub | Google Maps API
+
+---
+
+## 📌 Projects
+
+### 📰 UTC News Platform
+- Full stack news platform
+- Admin dashboard for publishing content
+- Secure authentication system
+
+### 🏠 Right Value Property Platform
+- Real estate listing platform
+- Integrated Google Maps API
+- Advanced property search system
+
+---
+
+## 📊 GitHub Stats
+
+![Harsh's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOURUSERNAME&layout=compact)
+
+---
+
+## 🌐 Connect With Me
+
+LinkedIn: (https://www.linkedin.com/in/harsh-kumar-shah/)  
+Email: shahharsh1243@gmail.com
